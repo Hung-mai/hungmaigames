@@ -1,0 +1,5 @@
+node_modules/
+dist/
+# ảnh chụp kiểm tra từ shot() trong gallery
+art/screens/
+art/icons/

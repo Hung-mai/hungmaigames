@@ -25,5 +25,9 @@ Thư mục làm game web HTML5 để đăng lên CrazyGames, sau đó là Poki.
 ## Thư mục
 
 - `0.Research/`: toàn bộ nghiên cứu ngày 11/12/2026. Bắt đầu từ `0.Research/README.md`.
-- `1.Museum Dash/`: game đầu tiên, có repo git riêng. Ý tưởng nằm ở mục 1 của `0.Research/06-3-y-tuong-game.md`.
-- `GDD Place perfect.xlsx`: file GDD dạng bảng tính.
+- Cả thư mục `HungMaiGame/` là một repo git.
+- `1.Museum Dash/`: game đầu tiên. Ý tưởng nằm ở mục 1 của `0.Research/06-3-y-tuong-game.md`.
+  - `GDD Museum Dash.xlsx`: bản thiết kế chi tiết (18 sheet). Đây là nguồn chính khi làm game.
+  - `gdd-src/`: mô phỏng kinh tế và script tạo lại file GDD. Chạy `make.sh` sẽ ghi đè chỉnh sửa tay trong file xlsx.
+  - `Museum Dash/`: code game (Vite + TypeScript + three.js). Toàn bộ asset 3D, icon, giao diện và ảnh bìa dựng bằng code, phong cách khối vuông kiểu Roblox. Quy tắc đồ họa và cách xem asset (`npm run dev`, mở `/gallery.html`) nằm ở `Museum Dash/ART.md`.
+- `GDD Place perfect.xlsx`: GDD mẫu của game khác, chỉ để tham khảo cấu trúc. Không bắt buộc làm theo y hệt: phần nào game cần thì dùng, không cần thì bỏ (ví dụ bảng xếp hạng).
